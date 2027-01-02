@@ -102,9 +102,9 @@ I'm a software developer with a strong Python focus and a growing PyTorch expert
 
 ## Top Repositories and Most Used Languages
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=yasharthbajpai&repo=flipkart-scapper&theme=dracula" width="31%" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=yasharthbajpai&repo=CS50P-Sol&theme=dracula" width="31%" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yasharthbajpai&layout=compact&theme=dracula&hide_border=true" width="31%" height="165" />
+  <img src="https://github-readme-stats-salesp07.vercel.app/api/pin/?username=yasharthbajpai&repo=ORCA&theme=dracula" width="31%" height="165" />
+  <img src="https://github-readme-stats-salesp07.vercel.app/api/pin/?username=yasharthbajpai&repo=netflix-imdb-ratings&theme=dracula" width="31%" height="165" />
+  <img src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=yasharthbajpai&layout=compact&theme=dracula&hide_border=true" width="31%" height="165" />
 </div>
 
 ##
